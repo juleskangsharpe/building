@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building</title>
+<style>
+/* Roboto Mono Regular 2.000986 (2015), the version "Jules Building poem 2.indd"
+   uses. Copyright 2015 Google Inc., Apache License 2.0. Subset to Basic Latin and ’. */
+@font-face {
+  font-family: "Roboto Mono 2015";
+  src: url(data:font/woff2;base64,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) format("woff2");
+  font-display: block;
+}
+html, body { margin: 0; background: #fff; }
+body { overflow-x: hidden; }
+.poem {
+  position: absolute;
+  font-family: "Roboto Mono 2015", "Roboto Mono", monospace;
+  color: #000;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: none;
+}
+.poem div { position: absolute; left: 0; height: 1.2em; line-height: 1.2em; }
+.poem span { position: absolute; left: 0; top: 0; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+</style>
+</head>
+<body>
+<p class="visually-hidden">seeing a building get demolished is to be made aware of the forces outside of your control | the week prior we had all climbed into the building for the last time, ducking into a hole in a sheet of plywood | a bunch of broken windows, a birch tree growing out of the ceiling, a piece of glass held up by a chain, dangling close to our heads, a hole in the ground leading to a lower story | seeing a building one week and seeing it flattened the next feels like someone taking a meal from your hands while you are still eating it | i wasn’t done with that yet | i lived in that building | the first time I kissed you was in the garden behind the right tower | the garden is dead now and the building next door is flattened | and I am aware of the forces at play now | the bulldozer, the employees, the paycheck, the permit, the sale, the rent | I feel so small, but I am tired of looking away | I want to learn its language | If that involves becoming entangled with the machine, so help me god, I will do it.</p>
+<div class="poem" aria-hidden="true"></div>
+<script>
+"use strict";
+
+// The poem as "Jules Building poem 2.indd" sets it: Roboto Mono Regular 12 pt,
+// auto leading (14.4 pt), tracking 0, justified by word spaces alone, in a
+// frame 35.5 characters wide, centred on a US Letter page. InDesign's own line
+// breaks and hyphens.
+const LINES = [
+  "seeing a building get demolished",
+  "is to be made aware of the forces",
+  "outside of your control | the week",
+  "prior we had all climbed into the",
+  "building for the last time, ducking",
+  "into a hole in a sheet of plywood |",
+  "a bunch of broken windows, a birch",
+  "tree growing out of the ceiling, a",
+  "piece of glass held up by a chain,",
+  "dangling close to our heads, a hole",
+  "in the ground leading to a lower sto-",
+  "ry | seeing a building one week and",
+  "seeing it flattened the next feels",
+  "like someone taking a meal from your",
+  "hands while you are still eating it",
+  "| i wasn’t done with that yet | i",
+  "lived in that building | the first",
+  "time I kissed you was in the gar-",
+  "den behind the right tower | the",
+  "garden is dead now and the build-",
+  "ing next door is flattened | and I",
+  "am aware of the forces at play now",
+  "| the bulldozer, the employees, the",
+  "paycheck, the permit, the sale, the",
+  "rent | I feel so small, but I am",
+  "tired of looking away | I want to",
+  "learn its language | If that in-",
+  "volves becoming entangled with the",
+  "machine, so help me god, I will do it.",
+];
+
+const PAGE_W = 612, PAGE_H = 792;              // US Letter, pt
+const SIZE = 12, LEAD = 14.4;                  // pt
+const CELL = SIZE * 1229 / 2048;               // advance of every Roboto Mono glyph, pt
+const MEASURE = 35.5 * CELL;                   // frame width, pt
+const FIRST_BASELINE = 237;                    // from the top of the page, pt
+const BASELINE = LEAD / 2 + SIZE * 700 / 2048; // baseline in a CSS line box: half the leading plus half of ascent minus descent
+const X_HEIGHT = SIZE * 1082 / 2048;
+const BASE = LINES.length * LEAD;              // foot of the building, pt below its top
+
+// Moving the cursor parts the text around it. The glyphs beside the cursor
+// move apart; the gaps between them and the walls of the building close up to
+// make room, the nearest gaps most, so the building keeps its outline.
+const PART_WIDTH = 2.2 * CELL;          // half the gap the cursor opens in its own line, pt
+const PART_HEIGHT = 2.2 * LEAD;         // the gap narrows to nothing this far above and below, pt
+const SQUEEZE = 0.15 * CELL;            // letters of a word may close up by this much
+const MIN_SPACE = 0.35 * CELL;          // a word space shrinks to this, no less
+const REACH = 5 * CELL;                 // gaps this far from the cursor give way less, by a factor e
+const STIFFNESS = 320, DAMPING = 28;    // springs that carry each glyph to its place, 1/s² and 1/s
+const OPENING = 12;                     // rate at which the parting opens or closes, 1/s
+
+// Clicking the building breaks off the glyphs near the cursor, and they fall
+// to the ground at the foot of the window. Words left without enough under
+// them fall next, line by line upward. Clicking the ground below the building
+// puts every glyph back.
+const BREAK_RADIUS = 24;                // pt
+const GRAVITY = 1600;                   // pt/s²
+const BOUNCE = 0.3;                     // share of its speed a glyph keeps when it hits the ground
+const COLLAPSE_DELAY = 80;              // ms between a glyph falling and the glyphs it held up
+const MORTAR = 1 * CELL;                // a word stays up while its middle is no farther than this past what holds it
+const RETURN_STIFFNESS = 70, RETURN_DAMPING = 15;
+const BOX_BOTTOM = BASELINE + 0.22 * SIZE; // foot of a glyph's descender, from the top of its line box
+const THICKNESS = 0.55 * SIZE;          // height a fallen glyph adds to the heap, pt; glyphs in the heap overlap
+const BIN = CELL / 3;                   // width of a column of the heap, pt
+
+const INTACT = 0, FALLING = 1, RESTING = 2, RETURNING = 3;
+
+const poem = document.querySelector(".poem");
+const glyphs = [];
+const lines = LINES.map(buildLine);
+lines.forEach((line, i) => {
+  for (const c of line.chars) c.below = lines[i + 1]?.chars.filter(b => Math.abs(b.home - c.home) < CELL) ?? [];
+});
+const heap = new Map();                 // column → height of the heap of fallen glyphs, pt
+let scale = 1;                          // px per pt
+let ground = 0, wallLeft = 0, wallRight = 0; // pt, from the frame's top-left corner
+let pointer = null;                     // pt, from the frame's top-left corner
+let opening = 0, openingTarget = 0;
+let frameId = 0, then = 0;
+
+function buildLine(text, index) {
+  const row = document.createElement("div");
+  row.style.top = `${index * LEAD / SIZE}em`;
+  poem.append(row);
+  // InDesign gave each line's leftover width to its word spaces, equally; the
+  // overfull lines shrank their spaces the same way.
+  const tokens = text.split(" ");
+  const space = CELL + (MEASURE - text.length * CELL) / (tokens.length - 1);
+  const chars = [];
+  let x = 0;
+  tokens.forEach((token, word) => {
+    [...token].forEach((ch, letter) => {
+      const el = document.createElement("span");
+      el.textContent = ch;
+      row.append(el);
+      chars.push({ el, line: index, word, letter, home: x + letter * CELL,
+        state: INTACT, x: 0, y: 0, vx: 0, vy: 0, target: 0, fallAt: 0, kick: [0, 0], returnAt: 0, sliding: 0, drawn: "" });
+    });
+    x += token.length * CELL + space;
+  });
+  glyphs.push(...chars);
+  return { index, chars };
+}
+
+// --- Parting -----------------------------------------------------------------
+
+function part(line) {
+  const intact = line.chars.filter(c => c.state === INTACT);
+  for (const c of intact) c.target = 0;
+  if (!pointer || !opening) return;
+  const dy = Math.abs(pointer.y - (line.index * LEAD + BASELINE - X_HEIGHT / 2));
+  if (dy >= PART_HEIGHT) return;
+  const half = opening * PART_WIDTH * Math.sqrt(1 - (dy / PART_HEIGHT) ** 2);
+  const k = intact.findIndex(c => c.home + CELL / 2 >= pointer.x);
+  const left = k < 0 ? intact : intact.slice(0, k);
+  const right = k < 0 ? [] : intact.slice(k);
+  push(left.reverse(), -1, half);
+  push(right, 1, half);
+}
+
+// Move the glyphs on one side of the cursor (nearest first) away from it, in
+// direction dir, closing up the gaps between them and the wall.
+function push(chars, dir, half) {
+  if (!chars.length) return;
+  const edge = dir < 0 ? chars[0].home + CELL : chars[0].home;
+  const need = Math.min(1.5 * half, dir * (pointer.x + dir * half - edge));
+  if (need <= 0) return;
+  const slack = [], weight = [];
+  chars.forEach((a, j) => {
+    const b = chars[j + 1];             // the next glyph out, or the wall
+    const far = dir < 0 ? (b ? b.home + CELL : 0) : (b ? b.home : MEASURE);
+    const near = dir < 0 ? a.home : a.home + CELL;
+    const letters = b && b.word === a.word && Math.abs(b.letter - a.letter) === 1;
+    const least = !b ? 0 : letters ? -SQUEEZE : MIN_SPACE;
+    slack.push(Math.max(0, dir * (far - near) - least));
+    weight.push(Math.exp(-Math.abs((near + far) / 2 - pointer.x) / REACH));
+  });
+  // Each gap gives up the same share of its slack, scaled by its weight and
+  // capped at all of it: find the share that adds up to what is needed.
+  const total = slack.reduce((s, v) => s + v, 0);
+  const wanted = Math.min(need, total);
+  let lo = 0, hi = 1 / Math.min(...weight);
+  for (let n = 0; n < 30; n++) {
+    const mid = (lo + hi) / 2;
+    const got = slack.reduce((s, v, j) => s + v * Math.min(1, mid * weight[j]), 0);
+    if (got < wanted) lo = mid; else hi = mid;
+  }
+  let d = wanted;
+  chars.forEach((c, j) => {
+    c.target = dir * d;
+    d -= slack[j] * Math.min(1, hi * weight[j]);
+  });
+}
+
+// --- Breaking and falling --------------------------------------------------------
+
+const unbroken = c => c.state === INTACT && !c.fallAt;
+const standing = c => unbroken(c) || c.state === RETURNING;
+
+function shatter(p, now) {
+  let broke = false;
+  for (const c of glyphs) {
+    if (!unbroken(c)) continue;
+    const dx = c.home + CELL / 2 - p.x, dy = c.line * LEAD + BASELINE - X_HEIGHT / 2 - p.y;
+    const d = Math.hypot(dx, dy);
+    if (d > BREAK_RADIUS * (0.7 + 0.6 * Math.random())) continue;
+    const speed = 20 + 60 * Math.random();
+    c.fallAt = now + 60 * Math.random();
+    c.kick = [dx / (d || 1) * speed, dy / (d || 1) * speed - 20 - 80 * Math.random()];
+    broke = true;
+  }
+  if (broke) collapse(now);
+}
+
+// A run of letters still standing stays up while everything under it stands,
+// or while its middle lies over what still holds it, give or take the mortar;
+// the foot of the building rests on the ground. A run that fails falls a moment
+// after the last glyph that held it.
+function collapse(now) {
+  for (let i = lines.length - 2; i >= 0; i--) {
+    for (const run of runs(lines[i].chars)) {
+      const under = [...new Set(run.flatMap(c => c.below))];
+      const held = under.filter(standing);
+      if (held.length === under.length) continue;
+      const middle = (run[0].home + run[run.length - 1].home + CELL) / 2;
+      if (held.length && middle >= Math.min(...held.map(b => b.home)) - MORTAR
+        && middle <= Math.max(...held.map(b => b.home)) + CELL + MORTAR) continue;
+      const after = Math.max(now, ...under.map(b => b.fallAt)) + COLLAPSE_DELAY;
+      for (const c of run) {
+        c.fallAt = after + 60 * Math.random();
+        c.kick = [24 * (Math.random() - 0.5), 10 * Math.random()];
+      }
+    }
+  }
+}
+
+function runs(chars) {
+  const out = [];
+  let run = [];
+  for (const c of chars) {
+    const last = run[run.length - 1];
+    if (!unbroken(c)) { if (run.length) out.push(run); run = []; continue; }
+    if (last && (last.word !== c.word || c.letter !== last.letter + 1)) { out.push(run); run = []; }
+    run.push(c);
+  }
+  if (run.length) out.push(run);
+  return out;
+}
+
+// Height of the ground or of the heap under a glyph whose cell starts at x.
+function floorUnder(x) {
+  let h = 0;
+  for (let b = Math.floor((x + 1) / BIN); b <= Math.floor((x + CELL - 1) / BIN); b++) h = Math.max(h, heap.get(b) || 0);
+  return ground - h;
+}
+
+function fly(c, dt) {
+  c.vy += GRAVITY * dt;
+  c.x += c.vx * dt;
+  c.y += c.vy * dt;
+  let x = c.home + c.x;
+  if (x < wallLeft || x > wallRight) {
+    x = Math.min(wallRight, Math.max(wallLeft, x));
+    c.x = x - c.home;
+    c.vx *= -0.5;
+  }
+  const floor = floorUnder(x), bottom = c.line * LEAD + c.y + BOX_BOTTOM;
+  if (bottom < floor) return;
+  c.y = floor - BOX_BOTTOM - c.line * LEAD;
+  // A glyph that lands on a slope of the heap slides down it.
+  const toLeft = floorUnder(x - CELL), toRight = floorUnder(x + CELL);
+  if (Math.max(toLeft, toRight) - floor > 0.35 * THICKNESS && c.sliding < 1.5) {
+    c.sliding += dt;
+    c.vx = (toLeft > toRight ? -1 : 1) * 60;
+    c.vy = 0;
+    return;
+  }
+  if (c.vy > 90) {
+    c.vy *= -BOUNCE;
+    c.vx *= 0.6;
+    return;
+  }
+  c.state = RESTING;
+  c.vx = c.vy = 0;
+  const height = ground - floor + THICKNESS;
+  for (let b = Math.floor((x + 1) / BIN); b <= Math.floor((x + CELL - 1) / BIN); b++) heap.set(b, Math.max(heap.get(b) || 0, height));
+}
+
+function rebuild(now) {
+  heap.clear();
+  for (const c of glyphs) {
+    if (c.state === INTACT) c.fallAt = 0;
+    else if (c.state !== RETURNING) c.returnAt = now + (lines.length - 1 - c.line) * 25 + 150 * Math.random();
+  }
+}
+
+// --- Animation ---------------------------------------------------------------
+
+function spring(c, dt, k, damping) {
+  const steps = Math.ceil(dt * 120), h = dt / steps;
+  for (let s = 0; s < steps; s++) {
+    c.vx += (k * (c.target - c.x) - damping * c.vx) * h;
+    c.x += c.vx * h;
+    c.vy += (-k * c.y - damping * c.vy) * h;
+    c.y += c.vy * h;
+  }
+  if (Math.abs(c.target - c.x) < 0.01 && Math.abs(c.y) < 0.01 && Math.abs(c.vx) < 0.05 && Math.abs(c.vy) < 0.05) {
+    c.x = c.target;
+    c.y = c.vx = c.vy = 0;
+    return false;
+  }
+  return true;
+}
+
+function step(c, dt, now) {
+  if (c.returnAt && now >= c.returnAt) {
+    c.state = RETURNING;
+    c.returnAt = c.fallAt = 0;
+    c.sliding = 0;
+    c.target = 0;
+  }
+  if (c.state === INTACT && c.fallAt && now >= c.fallAt) {
+    c.state = FALLING;
+    [c.vx, c.vy] = c.kick;
+  }
+  switch (c.state) {
+    case INTACT: return spring(c, dt, STIFFNESS, DAMPING) || c.fallAt > 0;
+    case FALLING: fly(c, dt); return true;
+    case RESTING: return c.returnAt > 0;
+    case RETURNING:
+      if (!spring(c, dt, RETURN_STIFFNESS, RETURN_DAMPING)) c.state = INTACT;
+      return true;
+  }
+}
+
+function draw(c) {
+  const t = `translate(${((c.home + c.x) / SIZE).toFixed(4)}em,${(c.y / SIZE).toFixed(4)}em)`;
+  if (t !== c.drawn) c.el.style.transform = c.drawn = t;
+}
+
+function frame(now) {
+  const dt = Math.min(0.05, Math.max(0, (now - then) / 1000));
+  then = now;
+  opening += (openingTarget - opening) * (1 - Math.exp(-OPENING * dt));
+  if (Math.abs(openingTarget - opening) < 0.002) opening = openingTarget;
+  let busy = opening !== openingTarget || dt === 0;
+  for (const line of lines) part(line);
+  for (const c of glyphs) {
+    if (dt > 0 && step(c, dt, now)) busy = true;
+    draw(c);
+  }
+  frameId = busy ? requestAnimationFrame(frame) : 0;
+}
+
+function wake() {
+  if (!frameId) { then = performance.now(); frameId = requestAnimationFrame(frame); }
+}
+
+// --- Page ----------------------------------------------------------------------
+
+// Fit the page to the window, as InDesign's Fit Page in Window does; on a
+// narrow screen, enlarge the text to 15 px or to 88% of the width. The ground
+// is the foot of the window, or a little below the building if the window is
+// too short.
+function layout() {
+  const vw = document.documentElement.clientWidth, vh = window.innerHeight;
+  scale = Math.max(Math.min(vw / PAGE_W, vh / PAGE_H), Math.min(15 / SIZE, 0.88 * vw / MEASURE));
+  const top = (vh - PAGE_H * scale) / 2 + (FIRST_BASELINE - BASELINE) * scale;
+  const y = Math.max(16, Math.min(top, vh - BASE * scale - 16));
+  const left = (vw - MEASURE * scale) / 2;
+  Object.assign(poem.style, {
+    fontSize: `${SIZE * scale}px`,
+    width: `${MEASURE / SIZE}em`,
+    height: `${BASE / SIZE}em`,
+    left: `${left}px`,
+    top: `${y}px`,
+  });
+  const before = ground;
+  ground = Math.max((vh - y) / scale - 6, BASE + 3 * LEAD);
+  document.body.style.minHeight = `${y + (ground + 6) * scale}px`;
+  wallLeft = -left / scale;
+  wallRight = (vw - left) / scale - CELL;
+  for (const c of glyphs) if (c.state === RESTING) c.y += ground - before;
+  wake();
+}
+
+function track(e) {
+  const r = poem.getBoundingClientRect();
+  pointer = { x: (e.clientX - r.left) / scale, y: (e.clientY - r.top) / scale };
+  openingTarget = 1;
+  wake();
+}
+
+function press(e) {
+  if (e.button !== 0) return;
+  track(e);
+  const now = performance.now();
+  if (pointer.y > BASE) rebuild(now);
+  else shatter(pointer, now);
+}
+
+function release() {
+  openingTarget = 0;
+  wake();
+}
+
+layout();
+glyphs.forEach(draw);
+window.addEventListener("resize", layout);
+window.addEventListener("pointermove", track, { passive: true });
+window.addEventListener("pointerdown", press, { passive: true });
+window.addEventListener("pointerup", e => { if (e.pointerType !== "mouse") release(); });
+window.addEventListener("pointercancel", release);
+window.addEventListener("blur", release);
+document.documentElement.addEventListener("pointerleave", release);
+</script>
+</body>
+</html>
